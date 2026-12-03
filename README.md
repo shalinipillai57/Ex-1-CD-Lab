@@ -75,8 +75,10 @@ int main() {
 	return 0;
 }
 # OUTPUT
-![Uploading image.png…]()
-![Uploading image.png…]()
+
+
+<img width="1728" height="913" alt="image" src="https://github.com/user-attachments/assets/02c54ab4-3393-442c-b51d-d3303f28cacc" />
+<img width="1725" height="919" alt="image" src="https://github.com/user-attachments/assets/652e2898-eefe-48f2-8f28-979f067cfe17" />
 
 
 # RESULT
